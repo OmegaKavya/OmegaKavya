@@ -66,8 +66,10 @@ out to be confounded and was withdrawn.
 ### CogniLoop · adaptive tutoring, and the measurement problem underneath it
 
 IRT-grounded Bayesian Knowledge Tracing with parameters fitted by a from-scratch
-Baum-Welch, Thompson Sampling difficulty routing, and transcript-grounded quiz
-generation over open-domain video.
+Baum-Welch, a Thompson Sampling difficulty bandit, and transcript-grounded quiz
+generation over open-domain video. Its research pilot with real learners runs on
+Quantitative Aptitude and Logical Reasoning, where every question is hand-written
+and its answer key recomputed or solved blind before it is used.
 
 The research contribution is a negative result. Fitting BKT per skill, generating
 responses from a latent state and reporting the posterior as the outcome cannot
@@ -77,7 +79,7 @@ questions. The three difficulty tiers sit at mastery levels of 0.846, 0.929 and
 adaptive policy beats the best fixed one. An earlier significant result of my own
 was produced by exactly that construction, and it is withdrawn.
 
-`Python` `Flask` `ChromaDB` `scikit-learn` `Postgres` · **565 tests** · [Live](https://cogniloop-2svo.onrender.com) · [Code](https://github.com/OmegaKavya/CogniLoop)
+`Python` `Flask` `ChromaDB` `scikit-learn` `Postgres` · **920+ tests** · 90% coverage · CI · [Live](https://cogniloop-2svo.onrender.com) · [Code](https://github.com/OmegaKavya/CogniLoop)
 
 ### CineInfinity · full-stack film and anime platform
 
@@ -99,7 +101,7 @@ headers, so from the browser a rate limit arrives as an opaque failure. Proxied,
 it is one budget, cached across every visitor, and a 429 the interface can
 explain.
 
-`React` `Node.js` `Express` `MongoDB` `Firebase Auth` · **209 tests** · [Live](https://cineinfinity.web.app) · [Code](https://github.com/OmegaKavya/CineInfinity)
+`React` `Node.js` `Express` `MongoDB` `Firebase Auth` · **277 tests** · [Live](https://cineinfinity.web.app) · [Code](https://github.com/OmegaKavya/CineInfinity)
 
 ### MelodAI · what a network can and cannot hear in a Hindi film song
 
