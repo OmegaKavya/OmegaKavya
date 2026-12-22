@@ -50,8 +50,8 @@ end, plus Salesforce automation. Independent researcher in Hyderabad, India.
 B.Tech Computer Science, 2026, CGPA 9.32.
 
 What I actually do, across every project below, is check whether a reported
-number measures what it claims. It is how a 66% accuracy turned out to be
-hiding seven languages scored at zero, how four named customer segments turned
+number measures what it claims. It is how a reported 91% accuracy turned out
+to be hiding seven languages scored at zero, how four named customer segments turned
 out to be a partition of noise, and how a significant result of my own turned
 out to be confounded and was withdrawn.
 
@@ -65,8 +65,8 @@ out to be confounded and was withdrawn.
 
 ### CogniLoop · adaptive tutoring, and the measurement problem underneath it
 
-IRT-grounded Bayesian Knowledge Tracing with parameters fitted by a from-scratch
-Baum-Welch, a Thompson Sampling difficulty bandit, and transcript-grounded quiz
+Bayesian Knowledge Tracing whose guess and slip depend on question difficulty, a
+from-scratch Baum-Welch fitter, a Thompson Sampling difficulty bandit, and transcript-grounded quiz
 generation over open-domain video. Its research pilot with real learners runs on
 Quantitative Aptitude and Logical Reasoning, where every question is hand-written
 and its answer key recomputed or solved blind before it is used.
@@ -90,10 +90,10 @@ TMDb, OMDb and AniList.
 Two things a review site does not usually have. A **watch-order resolver** runs a
 topological sort over a franchise's prequel and sequel edges, so a series is
 ordered by its story rather than its release dates, with recaps and side stories
-classified and ranked separately. And **Your Signal** reads your ratings back
-against the crowd: the distribution across all ten points, where you diverge, and
-Wilson score intervals rather than raw averages, so it says the sample is too
-small instead of drawing confident bars over nothing.
+classified and ranked separately. Search any anime by title, and every entry can
+say why it sits where it does. And **Your Signal** reads your ratings back
+against the people here who rated the same films: the distribution across all ten
+points and where you diverge, with no verdict until at least three films are shared.
 
 AniList is proxied through the server rather than called from the browser,
 because the API rate-limits per client IP and returns the refusal without CORS
@@ -101,7 +101,7 @@ headers, so from the browser a rate limit arrives as an opaque failure. Proxied,
 it is one budget, cached across every visitor, and a 429 the interface can
 explain.
 
-`React` `Node.js` `Express` `MongoDB` `Firebase Auth` · **277 tests** · [Live](https://cineinfinity.web.app) · [Code](https://github.com/OmegaKavya/CineInfinity)
+`React` `Node.js` `Express` `MongoDB` `Firebase Auth` · **365 tests** · [Live](https://cineinfinity.web.app) · [Code](https://github.com/OmegaKavya/CineInfinity)
 
 ### MelodAI · what a network can and cannot hear in a Hindi film song
 
@@ -117,14 +117,14 @@ which took the install from 2.1 GB to 441 MB and made a 512 MB host viable.
 
 ### Which Language Is This · seventeen languages, in your browser
 
-The reported 66% was concealing seven languages scored at exactly **0%**, because
+It reported 91%. It was really 65.8%, with seven languages at exactly **0%**, because
 the cleaning step kept only ASCII and deleted every non-Latin script. Fixed end to
 end: worst language 0% to 96.5%, overall 99.1%.
 
 The model is exported and runs client side with no backend, reproducing
 scikit-learn on all 2,053 held-out rows to **1.9e-7**.
 
-`scikit-learn` `NumPy` `React` · **24 tests** · [Live](https://whichlanguage.web.app) · [Code](https://github.com/OmegaKavya/Language-Detection)
+`scikit-learn` `NumPy` `React` · **36 tests** · [Live](https://whichlanguage.web.app) · [Code](https://github.com/OmegaKavya/Language-Detection)
 
 ### Are These Clusters Real? · a validity test for clustering
 
@@ -133,16 +133,17 @@ independent. Rebuilt as the test that establishes it: a permutation null, the ga
 statistic, bootstrap stability, and three clustering algorithms, **all four
 agreeing** in both directions.
 
-Runs entirely in a Web Worker. The Python reference and the JavaScript port share
-one deterministic generator, so they are compared as numbers: 104 values, worst
-relative difference **2e-14**.
+Runs entirely in the browser, on Web Workers. The Python reference and the JavaScript port share
+one deterministic generator, so they are compared as numbers: 263 values, worst
+relative difference **1.1e-13**.
 
 `NumPy` `scikit-learn` `React` `Web Workers` · [Live](https://are-these-clusters-real.web.app) · [Code](https://github.com/OmegaKavya/user-segmentation-app)
 
 ### BrainBuddy · Smart India Hackathon 2024, third place
 
-A gamified study companion built with my team Ignited Minds. 25 self-contained
-pages of plain HTML, CSS and JavaScript with no build step, which is the right
+A study companion prototype built with my team Ignited Minds: small games, timed
+quizzes, cheat sheets and a C study plan. 25 pages of plain HTML, CSS and
+JavaScript with no build step, which is the right
 trade when the clock is the constraint.
 
 `HTML` `CSS` `JavaScript` · [Live](https://omegakavya.github.io/BrainBuddy_SIH2024/) · [Code](https://github.com/OmegaKavya/BrainBuddy_SIH2024)
