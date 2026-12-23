@@ -56,97 +56,32 @@ out to be a partition of noise, and how a significant result of my own turned
 out to be confounded and was withdrawn.
 
 - Methodology paper on a confound in simulated evaluations of adaptive difficulty, under review at the Journal of Educational Data Mining
-- **Salesforce Agentforce** and **Databricks Data Engineer Associate** certified
+- **Databricks Data Engineer Professional**, **Claude Certified Architect Professional** and **Salesforce Agentforce Specialist** certified
 - Cricket vice-captain, swimming gold medallist, competitive programmer
 
 ---
 
 ## Featured work
 
-### CogniLoop · adaptive tutoring, and the measurement problem underneath it
+Each drawing uses the project's own data. Click one to open it.
 
-Bayesian Knowledge Tracing whose guess and slip depend on question difficulty, a
-from-scratch Baum-Welch fitter, a Thompson Sampling difficulty bandit, and transcript-grounded quiz
-generation over open-domain video. Its research pilot with real learners runs on
-Quantitative Aptitude and Logical Reasoning, where every question is hand-written
-and its answer key recomputed or solved blind before it is used.
+<a href="https://cogniloop-2svo.onrender.com"><img src="assets/cogniloop.svg" width="420" alt="CogniLoop, an adaptive tutor. The same eight answers score 30, 55 or 94 percent depending only on question difficulty."></a>
+<a href="https://cineinfinity.web.app"><img src="assets/cineinfinity.svg" width="420" alt="CineInfinity, film and anime reviews. Parts of an anime series move from release order into story order."></a>
+<a href="https://melodai.web.app"><img src="assets/melodai.svg" width="420" alt="MelodAI, which predicts how energetic a Hindi film song is."></a>
+<a href="https://whichlanguage.web.app"><img src="assets/language.svg" width="420" alt="Which Language Is This. Reported 91 percent, really 65.8, fixed to 99.1."></a>
+<a href="https://are-these-clusters-real.web.app"><img src="assets/clusters.svg" width="420" alt="Are These Clusters Real? Four customer segments turn out to be one crowd."></a>
+<a href="https://github.com/OmegaKavya/factwarden"><img src="assets/factwarden.svg" width="420" alt="factwarden, which finds every place that still repeats an old number."></a>
+<a href="https://omegakavya.github.io/BrainBuddy_SIH2024/"><picture><source media="(max-width: 600px)" srcset="assets/brainbuddy_phone.svg"><img src="assets/brainbuddy.svg" width="846" alt="BrainBuddy, a study companion. Third place at Smart India Hackathon 2024, built with team Ignited Minds."></picture></a>
 
-The research contribution is a negative result. Fitting BKT per skill, generating
-responses from a latent state and reporting the posterior as the outcome cannot
-distinguish a policy that teaches better from one that merely asks harder
-questions. The three difficulty tiers sit at mastery levels of 0.846, 0.929 and
-1.000, compressed into the top of the scale, so over the range learners occupy no
-adaptive policy beats the best fixed one. An earlier significant result of my own
-was produced by exactly that construction, and it is withdrawn.
-
-`Python` `Flask` `ChromaDB` `scikit-learn` `Postgres` · **920+ tests** · 90% coverage · CI · [Live](https://cogniloop-2svo.onrender.com) · [Code](https://github.com/OmegaKavya/CogniLoop)
-
-### CineInfinity · full-stack film and anime platform
-
-React front end, Express and MongoDB behind it, Firebase authentication, deployed
-across Firebase Hosting and Render. Reviews, ratings, watchlists and search over
-TMDb, OMDb and AniList.
-
-Two things a review site does not usually have. A **watch-order resolver** runs a
-topological sort over a franchise's prequel and sequel edges, so a series is
-ordered by its story rather than its release dates, with recaps and side stories
-classified and ranked separately. Search any anime by title, and every entry can
-say why it sits where it does. And **Your Signal** reads your ratings back
-against the people here who rated the same films: the distribution across all ten
-points and where you diverge, with no verdict until at least three films are shared.
-
-AniList is proxied through the server rather than called from the browser,
-because the API rate-limits per client IP and returns the refusal without CORS
-headers, so from the browser a rate limit arrives as an opaque failure. Proxied,
-it is one budget, cached across every visitor, and a 429 the interface can
-explain.
-
-`React` `Node.js` `Express` `MongoDB` `Firebase Auth` · **365 tests** · [Live](https://cineinfinity.web.app) · [Code](https://github.com/OmegaKavya/CineInfinity)
-
-### MelodAI · what a network can and cannot hear in a Hindi film song
-
-Predicts energy at **26 of 26** on held-out songs and shows the evidence: the
-per-window energy curve drawn over the spectrogram it came from, the AudioSet
-classes the network assigns, nearest songs in embedding space, and the corpus map.
-
-Measured that arousal is recoverable from this audio and valence is not: 85.2%
-against 44.7% on a k-NN probe, silhouette 0.073. Serving carries no TensorFlow,
-which took the install from 2.1 GB to 441 MB and made a 512 MB host viable.
-
-`TensorFlow` `YAMNet` `TFLite` `Librosa` `FastAPI` `React` · [Live](https://melodai.web.app) · [Code](https://github.com/OmegaKavya/MelodAI)
-
-### Which Language Is This · seventeen languages, in your browser
-
-It reported 91%. It was really 65.8%, with seven languages at exactly **0%**, because
-the cleaning step kept only ASCII and deleted every non-Latin script. Fixed end to
-end: worst language 0% to 96.5%, overall 99.1%.
-
-The model is exported and runs client side with no backend, reproducing
-scikit-learn on all 2,053 held-out rows to **1.9e-7**.
-
-`scikit-learn` `NumPy` `React` · **36 tests** · [Live](https://whichlanguage.web.app) · [Code](https://github.com/OmegaKavya/Language-Detection)
-
-### Are These Clusters Real? · a validity test for clustering
-
-Four named customer segments that behaved identically, on data whose columns are
-independent. Rebuilt as the test that establishes it: a permutation null, the gap
-statistic, bootstrap stability, and three clustering algorithms, **all four
-agreeing** in both directions.
-
-Runs entirely in the browser, on Web Workers. The Python reference and the JavaScript port share
-one deterministic generator, so they are compared as numbers: 263 values, worst
-relative difference **1.1e-13**.
-
-`NumPy` `scikit-learn` `React` `Web Workers` · [Live](https://are-these-clusters-real.web.app) · [Code](https://github.com/OmegaKavya/user-segmentation-app)
-
-### BrainBuddy · Smart India Hackathon 2024, third place
-
-A study companion prototype built with my team Ignited Minds: small games, timed
-quizzes, cheat sheets and a C study plan. 25 pages of plain HTML, CSS and
-JavaScript with no build step, which is the right
-trade when the clock is the constraint.
-
-`HTML` `CSS` `JavaScript` · [Live](https://omegakavya.github.io/BrainBuddy_SIH2024/) · [Code](https://github.com/OmegaKavya/BrainBuddy_SIH2024)
+<p align="center">
+  <a href="https://github.com/OmegaKavya/CogniLoop"><img src="https://img.shields.io/badge/CogniLoop-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="CogniLoop source code"></a>
+  <a href="https://github.com/OmegaKavya/CineInfinity"><img src="https://img.shields.io/badge/CineInfinity-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="CineInfinity source code"></a>
+  <a href="https://github.com/OmegaKavya/MelodAI"><img src="https://img.shields.io/badge/MelodAI-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="MelodAI source code"></a>
+  <a href="https://github.com/OmegaKavya/Language-Detection"><img src="https://img.shields.io/badge/Which%20Language-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="Which Language source code"></a>
+  <a href="https://github.com/OmegaKavya/user-segmentation-app"><img src="https://img.shields.io/badge/Clusters-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="Clusters source code"></a>
+  <a href="https://github.com/OmegaKavya/factwarden"><img src="https://img.shields.io/badge/factwarden-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="factwarden source code"></a>
+  <a href="https://github.com/OmegaKavya/BrainBuddy_SIH2024"><img src="https://img.shields.io/badge/BrainBuddy-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="BrainBuddy source code"></a>
+</p>
 
 ---
 
@@ -187,11 +122,10 @@ trade when the clock is the constraint.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=OmegaKavya&show_icons=true&hide_border=true&bg_color=0a0d12&title_color=22e5ff&icon_color=22e5ff&text_color=93a1ad&ring_color=22e5ff&include_all_commits=true&rank_icon=github" height="165" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmegaKavya&layout=compact&hide_border=true&bg_color=0a0d12&title_color=22e5ff&text_color=93a1ad&langs_count=8" height="165" alt="Top languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=OmegaKavya&hide_border=true&background=0a0d12&stroke=22e5ff&ring=22e5ff&fire=22e5ff&currStreakLabel=22e5ff&sideLabels=93a1ad&currStreakNum=f3f6f8&sideNums=f3f6f8&dates=5f6b76" height="165" alt="Streak" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22e5ff,50:0891b2,100:0a0d12&height=120&section=footer" width="100%" alt="" />
+<a href="https://aggarwalkavya.web.app"><picture><source media="(max-width: 600px)" srcset="assets/signature_phone.svg"><img src="assets/signature.svg" width="846" alt="A small machine of steel bars draws Kavya Aggarwal's signature, an infinity loop."></picture></a>
 
 </div>
