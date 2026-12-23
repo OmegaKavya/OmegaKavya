@@ -83,6 +83,8 @@ Each drawing uses the project's own data. Click one to open it.
   <a href="https://github.com/OmegaKavya/BrainBuddy_SIH2024"><img src="https://img.shields.io/badge/BrainBuddy-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="BrainBuddy source code"></a>
 </p>
 
+<a href="https://aggarwalkavya.web.app/trial"><picture><source media="(max-width: 600px)" srcset="assets/trial_phone.svg"><img src="assets/trial.svg" width="846" alt="The trial of Kavya Aggarwal. You are the judge. Should you hire him?"></picture></a>
+
 ---
 
 ## Tech
