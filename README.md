@@ -69,7 +69,7 @@ Each drawing uses the project's own data. Click one to open it.
 <a href="https://cineinfinity.web.app"><img src="assets/cineinfinity.svg" width="420" alt="CineInfinity, film and anime reviews. Parts of an anime series move from release order into story order."></a>
 <a href="https://melodai.web.app"><img src="assets/melodai.svg" width="420" alt="MelodAI, which predicts how energetic a Hindi film song is."></a>
 <a href="https://whichlanguage.web.app"><img src="assets/language.svg" width="420" alt="Which Language Is This. Reported 91 percent, really 65.8, fixed to 99.1."></a>
-<a href="https://are-these-clusters-real.web.app"><img src="assets/clusters.svg" width="420" alt="Are These Clusters Real? Four customer segments turn out to be one crowd."></a>
+<a href="https://are-these-clusters-real.web.app"><img src="assets/clusters.svg" width="420" alt="Are These Clusters Real? Four customer segments, which do no better than shuffled data."></a>
 <a href="https://github.com/OmegaKavya/factwarden"><img src="assets/factwarden.svg" width="420" alt="factwarden, which finds every place that still repeats an old number."></a>
 <a href="https://omegakavya.github.io/BrainBuddy_SIH2024/"><picture><source media="(max-width: 600px)" srcset="assets/brainbuddy_phone.svg"><img src="assets/brainbuddy.svg" width="846" alt="BrainBuddy, a study companion. Third place at Smart India Hackathon 2024, built with team Ignited Minds."></picture></a>
 
