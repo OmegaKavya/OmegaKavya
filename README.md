@@ -56,7 +56,7 @@ out to be a partition of noise, and how a significant result of my own turned
 out to be confounded and was withdrawn.
 
 - Methodology paper on a confound in simulated evaluations of adaptive difficulty, under review at the Journal of Educational Data Mining
-- **Databricks Data Engineer Professional**, **Claude Certified Architect Professional** and **Salesforce Agentforce Specialist** certified
+- **Databricks Data Engineer Professional**, **Claude Certified Architect Professional**, **Salesforce Platform Developer** and **Salesforce Agentforce Specialist** certified
 - Cricket vice-captain, swimming gold medallist, competitive programmer
 
 ---
