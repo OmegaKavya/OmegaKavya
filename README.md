@@ -28,6 +28,12 @@
 </p>
 
 <p>
+  <a href="https://dev.to/omega_kavya">
+    <img src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="DEV"/>
+  </a>
+  <a href="https://medium.com/@omega_kavya">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/>
+  </a>
   <a href="https://www.credly.com/users/omega-kavya">
     <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"/>
   </a>
