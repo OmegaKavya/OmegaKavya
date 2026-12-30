@@ -77,7 +77,8 @@ Each drawing uses the project's own data. Click one to open it.
 <a href="https://whichlanguage.web.app"><img src="assets/language.svg" width="420" alt="Which Language Is This. Reported 91 percent, really 65.8, fixed to 99.1."></a>
 <a href="https://are-these-clusters-real.web.app"><img src="assets/clusters.svg" width="420" alt="Are These Clusters Real? Four customer segments, which do no better than shuffled data."></a>
 <a href="https://github.com/OmegaKavya/factwarden"><img src="assets/factwarden.svg" width="420" alt="factwarden, which finds every place that still repeats an old number."></a>
-<a href="https://omegakavya.github.io/BrainBuddy_SIH2024/"><picture><source media="(max-width: 600px)" srcset="assets/brainbuddy_phone.svg"><img src="assets/brainbuddy.svg" width="846" alt="BrainBuddy, a study companion. Third place at Smart India Hackathon 2024, built with team Ignited Minds."></picture></a>
+<a href="https://github.com/OmegaKavya/cheatlint"><img src="assets/cheatlint.svg" width="420" alt="cheatlint, which checks whether a quiz sends its answers to the browser before anyone has answered."></a>
+<a href="https://omegakavya.github.io/BrainBuddy_SIH2024/"><img src="assets/brainbuddy.svg" width="420" alt="BrainBuddy, a study companion. Third place at Smart India Hackathon 2024, built with team Ignited Minds."></a>
 
 <p align="center">
   <a href="https://github.com/OmegaKavya/CogniLoop"><img src="https://img.shields.io/badge/CogniLoop-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="CogniLoop source code"></a>
@@ -86,6 +87,7 @@ Each drawing uses the project's own data. Click one to open it.
   <a href="https://github.com/OmegaKavya/Language-Detection"><img src="https://img.shields.io/badge/Which%20Language-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="Which Language source code"></a>
   <a href="https://github.com/OmegaKavya/user-segmentation-app"><img src="https://img.shields.io/badge/Clusters-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="Clusters source code"></a>
   <a href="https://github.com/OmegaKavya/factwarden"><img src="https://img.shields.io/badge/factwarden-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="factwarden source code"></a>
+  <a href="https://github.com/OmegaKavya/cheatlint"><img src="https://img.shields.io/badge/cheatlint-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="cheatlint source code"></a>
   <a href="https://github.com/OmegaKavya/BrainBuddy_SIH2024"><img src="https://img.shields.io/badge/BrainBuddy-13202b?style=for-the-badge&logo=github&logoColor=22e5ff" alt="BrainBuddy source code"></a>
 </p>
 
